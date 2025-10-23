@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Kinadia!
+# 👋 Hi, I'm Karina!
 
 💻 **Full Stack Developer** specialized in **Python**, **JavaScript**, and **React**.  
 I build scalable, user-focused applications that connect functionality with great design.  
